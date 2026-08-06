@@ -15,6 +15,14 @@
   "permissions": [
     "activeTab"
   ],
+  "commands": {
+    "reopen-on-12ft": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+F"
+      },
+      "description": "Open current page on 12ft.io"
+    }
+  },
   "background": {
     "scripts": [
       "scripts/bg.js"
